@@ -6,11 +6,14 @@ OpenSAT is not a question bank, an official-score predictor, a credential scrape
 
 ## Plugin functions
 
+- [Onboarding](Onboarding) — establishes a provisional learner model, preferences, score context, and practice constraints.
 - [Daily Sprints](Daily-Sprints) — adaptive 20-minute practice with explicit purpose, success criteria, and exit conditions.
 - [On-Demand Sessions](On-Demand-Sessions) — optional follow-up work selected from current response evidence after a sprint or activity.
 - [Mistake Autopsy](Mistake-Autopsy) — separates observed facts from provisional hypotheses and recurring error signatures.
 - [Strategy Labs](Strategy-Labs) — compares solving procedures in small paired or counterbalanced trials.
+- [Progress Review](Progress-Review) — compares official evidence, transfer, timing, confidence, recurrence, and variance.
 - [Learner Model and Diagnostics](Learner-Model-and-Diagnostics) — tracks skill stage, timing, confidence, response stability, review, and evidence provenance.
+- [Learning Design and Materials](Learning-Design-and-Materials) — explains the cognitive-science and instructional principles behind the tracks.
 - [Practice Scan and Privacy](Practice-Scan-and-Privacy) — defines the user-authorized, read-only boundary for importing derived evidence from completed practice.
 
 ## Personalization principle
